@@ -65,23 +65,25 @@
 
 <body>
 
-<div class="container">
+OB<div class="container">
     <h1>Welcome to Cloud Gen 1.0</h1>
-    <div class="tagline">Lead the World</div>
+OB    <div class="tagline">Lead the World</div>
 
-    <div class="description">
+OB    <div class="description">
         Learn modern IT technologies including Cloud Computing, 
         DevOps, Java, Web Development, and emerging tech skills 
         to build the future.
     </div>
 
-    <button class="btn">Start Learning</button>
+    <button class="btn">I love you Adeeba&Ali</button>
 </div>
-
-<footer>
-    © 2026 Cloud Gen 1.0 | IT Training
+OBOB
+OB<footer>
+    ©2026 Cloud Gen 1.0 | IT Training
 </footer>
-
+OB
 </body>
->
+
+
+
 
