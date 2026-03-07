@@ -77,7 +77,7 @@
 
     <button class="btn">start here</button>
 </div>
-OBOB
+
 OB<footer>
     ©2026 Cloud Gen 1.0 | IT Training
 </footer>
