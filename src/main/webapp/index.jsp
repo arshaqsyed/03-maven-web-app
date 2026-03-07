@@ -75,13 +75,13 @@
         to build the future.
     </div>
 
-    <button class="btn">I love you Adeeba&Ali</button>
+    <button class="btn">start here</button>
 </div>
 OBOB
 OB<footer>
     ©2026 Cloud Gen 1.0 | IT Training
 </footer>
-OB
+
 </body>
 
 
