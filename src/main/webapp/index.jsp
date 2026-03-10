@@ -66,7 +66,7 @@
 <body>
 
 OB<div class="container">
-    <h1>Welcome to Cloud Gen 1.0</h1>
+    <h1>Welcome to Cloud Gen 2.0</h1>
 OB    <div class="tagline">Lead the World</div>
 
 OB    <div class="description">
