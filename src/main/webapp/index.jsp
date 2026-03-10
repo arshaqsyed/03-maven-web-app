@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Cloud Gen 1.0</title>
+    <title>Cloud Gen 2.0</title>
 
     <style>
         body{
